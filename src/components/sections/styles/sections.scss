@@ -36,7 +36,7 @@
 						width: 320px;
 					}
 					.column-content {
-						@include mixins.flex;
+						flex: 1 1 0%;
 						width: auto;
 					}
 				}	

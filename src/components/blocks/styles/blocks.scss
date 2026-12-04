@@ -67,11 +67,11 @@
 		padding: 0 0 theme.$spacing-x8 0;
 		border-bottom: 1px dashed theme.$color-blue-x1;
 		opacity: 0;
-		@include mixins.transform(translateY(30px));
-		@include mixins.transition($section-transition);
+		transform: translateY(30px);
+		transition: $section-transition;
 		&.section-visible {
 			opacity: 1;
-			@include mixins.transform(translateY(0));
+			transform: translateY(0);
 		}
 		&:last-child {
 			margin-bottom: 0;
@@ -80,7 +80,7 @@
 		}
 		@media (prefers-reduced-motion: reduce) {
 			opacity: 1;
-			@include mixins.transform(none);
+			transform: none;
 			transition: none;
 		}
 	}

@@ -18,8 +18,8 @@
 	// The open / close animation is driven by the --overlay-* custom properties documented in overlay.scss
 
 	.slideout-button {
-		@include mixins.flex-display(flex);
-		@include mixins.gap(theme.$spacing-x2);
+		display: flex;
+		gap: theme.$spacing-x2;
 		margin: 0 auto;
 		color: theme.$color-bg;
 		.icon-wrapper .icon path {
@@ -81,7 +81,7 @@
 			margin: -#{$slideout-spacing} -#{$slideout-spacing} $slideout-spacing -#{$slideout-spacing};
 			height: $slideout-header;
 			@include mixins.flex-layout((align-items: center));
-			@include mixins.gap(theme.$spacing-x2);
+			gap: theme.$spacing-x2;
 			background-color: theme.$color-blue-x1;
 			border-bottom: theme.$spacing-x1 solid theme.$color-blue-x2;
 			.slideout-title, .slideout-close {

@@ -13,7 +13,7 @@ import type {
 	GalleryTouchType,
 	GalleryTouchRefType,
 } from './scripts/gallery-types';
-import { useFormattedId } from '@displaycoffee/scripts/hooks';
+import { useFormattedId } from '@displaycoffee/burmecia/hooks';
 import { gallery } from './scripts/gallery';
 
 /* Components */

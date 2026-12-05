@@ -72,7 +72,7 @@
 			height: 100%;
 		}
 		.slideout-border {
-			@include mixins.position($type: absolute, $top: 0, $bottom: 0, $right: 0, $left: 0, $z: 1);
+			@include mixins.position($inset: 0, $z: 1);
 			border: 1px solid theme.$color-light-gray;
 		}
 		.slideout-header {

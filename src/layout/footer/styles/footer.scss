@@ -26,7 +26,7 @@
 			bottom: 0;
 			margin: auto;
 			&, .footer-background-middle {
-				@include mixins.position($type: absolute, $left: 0, $right: 0, $z: 1);
+				@include mixins.position($left: 0, $right: 0, $z: 1);
 			}
 			.footer-background-top, .footer-background-bottom {
 				min-height: 1px;

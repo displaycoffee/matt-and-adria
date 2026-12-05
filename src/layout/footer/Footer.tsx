@@ -3,7 +3,7 @@ import './styles/footer.scss';
 
 /* Scripts */
 import { useAppContext } from '@/context/scripts/context-hooks';
-import { useRespond } from '@displaycoffee/scripts/hooks';
+import { useRespond } from '@displaycoffee/burmecia/hooks';
 
 /* Components */
 import { LinkExternal } from '@/components/blocks/Blocks';

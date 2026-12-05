@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// FOOTER
@@ -26,11 +26,11 @@
 			bottom: 0;
 			margin: auto;
 			&, .footer-background-middle {
-				@include mixins.position($type: absolute, $left: 0, $right: 0, $z: 1);
+				@include mixins.position($left: 0, $right: 0, $z: 1);
 			}
 			.footer-background-top, .footer-background-bottom {
 				min-height: 1px;
-				@include mixins.flex(0 1 auto);
+				flex: 0 1 auto;
 			}
 			.footer-background-top {
 				height: 25%;
@@ -56,7 +56,7 @@
 				}
 			}
 			.footer-content {
-				@include mixins.flex;
+				flex: 1 1 0%;
 				.footer-copyright {
 					padding: 25% 0 0 0;
 					font-size: functions.em(12px, rem);
@@ -70,13 +70,13 @@
 					a, .a {
 						&:not(:has(.button-label)) {
 							&:active, &:hover {
-								@include mixins.text-decoration-color(theme.$color-white);
+								text-decoration-color: theme.$color-white;
 							}
 						}
 						&:has(.button-label) {
 							&:active, &:hover {
 								.button-label {
-									@include mixins.text-decoration-color(theme.$color-white);
+									text-decoration-color: theme.$color-white;
 								}
 							}
 						}

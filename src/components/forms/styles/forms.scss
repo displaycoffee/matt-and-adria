@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// FORMS
@@ -66,15 +66,13 @@
 
 	button, .button {
 		@include mixins.flex-layout((display: inline-flex, flex-flow: row nowrap, align-items: center, justify-content: center));
-		@include mixins.gap(theme.$spacing-x1);
+		gap: theme.$spacing-x1;
 		border: 0;
 	}
 	.button {
 		max-width: 100%;
-		@include mixins.if-exists((
-			padding: $forms-button-spacing,
-		));
-		@if $forms-button-border-width != false {
+		padding: $forms-button-spacing;
+		@if $forms-button-border-width {
 			border: $forms-button-border-width solid transparent;
 		}
 		height: $forms-button-height;
@@ -85,45 +83,33 @@
 		}
 	}
 	.button-primary {
-		@include mixins.if-exists((
-			background-color: $forms-button-color-01,
-			border-color: $forms-button-color-02,
-			color: $forms-button-color-03,
-		));
+		background-color: $forms-button-color-01;
+		border-color: $forms-button-color-02;
+		color: $forms-button-color-03;
 		&:hover {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-04,
-				border-color: $forms-button-color-05,
-				color: $forms-button-color-06,
-			));
+			background-color: $forms-button-color-04;
+			border-color: $forms-button-color-05;
+			color: $forms-button-color-06;
 		}
 	}
 	.button-secondary {
-		@include mixins.if-exists((
-			background-color: $forms-button-color-07,
-			border-color: $forms-button-color-08,
-			color: $forms-button-color-09,
-		));
+		background-color: $forms-button-color-07;
+		border-color: $forms-button-color-08;
+		color: $forms-button-color-09;
 		&:hover {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-10,
-				border-color: $forms-button-color-11,
-				color: $forms-button-color-12,
-			));
+			background-color: $forms-button-color-10;
+			border-color: $forms-button-color-11;
+			color: $forms-button-color-12;
 		}
 	}
 	.button-tertiary {
-		@include mixins.if-exists((
-			background-color: $forms-button-color-13,
-			border-color: $forms-button-color-14,
-			color: $forms-button-color-15,
-		));
+		background-color: $forms-button-color-13;
+		border-color: $forms-button-color-14;
+		color: $forms-button-color-15;
 		&:hover {
-			@include mixins.if-exists((
-				background-color: $forms-button-color-16,
-				border-color: $forms-button-color-17,
-				color: $forms-button-color-18,
-			));
+			background-color: $forms-button-color-16;
+			border-color: $forms-button-color-17;
+			color: $forms-button-color-18;
 		}
 	}
 	.button-unstyled {

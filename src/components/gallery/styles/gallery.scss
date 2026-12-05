@@ -1,6 +1,6 @@
 // Local Sass modules
-@use '@displaycoffee/styles/functions';
-@use '@displaycoffee/styles/mixins';
+@use 'pkg:@displaycoffee/burmecia/functions';
+@use 'pkg:@displaycoffee/burmecia/mixins';
 @use '_core/styles/_theme';
 
 //// GALLERY
@@ -59,7 +59,7 @@
 			position: absolute;
 		}
 		.gallery-close {
-			@include mixins.position($top: $gallery-spacing, $right: $gallery-spacing);
+			@include mixins.position($type: null, $top: $gallery-spacing, $right: $gallery-spacing);
 		}
 		.gallery-image {
 			cursor: default;
@@ -77,7 +77,7 @@
 		}
 		.gallery-navigation {
 			.gallery-navigation-button {
-				@include mixins.position($top: 0, $bottom: 0);
+				@include mixins.position($type: null, $top: 0, $bottom: 0);
 				margin: auto 0;
 				.icon-wrapper {
 					@include mixins.sizing(65%, 65%);

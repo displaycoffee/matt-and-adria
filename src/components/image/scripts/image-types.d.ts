@@ -13,11 +13,12 @@ type Image = {
 	title?: string;
 	width?: number;
 	wrapperClasses?: string[];
+	wrapperElement?: 'div' | 'figure' | 'span'; // use span inside inline-only elements like buttons
 };
 
 type ImageAttributes = ImgHTMLAttributes<HTMLImageElement>;
 
-type WrapperAttributes = HTMLAttributes<HTMLDivElement>;
+type WrapperAttributes = HTMLAttributes<HTMLElement>;
 
 /* Export types */
 export type ImageAttributesType = ImageAttributes;

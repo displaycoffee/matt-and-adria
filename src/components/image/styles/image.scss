@@ -15,7 +15,7 @@
 		img {
 			line-height: 0;
 			max-width: 100%;
-			@include mixins.sizing(auto, auto);
+			@include mixins.sizing(auto);
 		}
 	}
 	.image-wrapper-fluid {
@@ -30,7 +30,7 @@
 		img {
 			max-width: none;
 			max-height: none;
-			@include mixins.sizing(100%, 100%);
+			@include mixins.sizing(100%);
 		}
 	}
 	.image-wrapper-contain {
@@ -79,7 +79,7 @@
 		border: 1px solid theme.$color-polaroid;
 		box-shadow: 2px 2px 3px theme.$color-polaroid-shadow;
 		img {
-			@include mixins.sizing(100%, 100%);
+			@include mixins.sizing(100%);
 			@include mixins.object-fit(center, cover);
 		}
 	}

@@ -51,7 +51,7 @@
 			.footer-flower {
 				width: 25%;
 				img {
-					@include mixins.sizing(100%, 100%);
+					@include mixins.sizing(100%);
 					@include mixins.object-fit(center, contain);
 				}
 			}

@@ -34,17 +34,8 @@
 						&:focus-visible {
 							outline-color: theme.$color-white;
 						}
-						&:not(:has(.button-label)) {
-							&:active, &:hover {
-								text-decoration-color: theme.$color-white;
-							}
-						}
-						&:has(.button-label) {
-							&:active, &:hover {
-								.button-label {
-									text-decoration-color: theme.$color-white;
-								}
-							}
+						&:active, &:hover {
+							text-decoration-color: theme.$color-white;
 						}
 					}
 				}

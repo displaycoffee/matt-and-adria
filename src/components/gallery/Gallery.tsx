@@ -193,7 +193,7 @@ const GalleryThumbnail = (props: GalleryThumbnailProps) => {
 			aria-haspopup={'dialog'}
 			ref={buttonRef}
 		>
-			<Image alt={image.alt} hasLazy={true} image={get.thumbnail(image.image)} wrapperClasses={['polaroid']} />
+			<Image alt={image.alt} hasLazy={true} image={get.thumbnail(image.image)} wrapperClasses={['polaroid']} wrapperElement={'span'} />
 		</Button>
 	);
 };

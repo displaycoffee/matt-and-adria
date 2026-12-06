@@ -6,7 +6,7 @@ import type { ImageProps, ImageAttributesType, WrapperAttributesType } from './s
 import { image as imageUtils } from './scripts/image';
 
 export const Image = (props: ImageProps) => {
-	const { alt, hasBg, hasLazy, hasWrapper = true, height, image, imageClass, width, wrapperClasses } = props;
+	const { alt, hasBg, hasLazy, hasWrapper = true, height, image, imageClass, width, wrapperClasses, wrapperElement: Wrapper = 'figure' } = props;
 	const wrapperPrefix = 'image-wrapper';
 
 	// Set up initial attributes
@@ -61,9 +61,9 @@ export const Image = (props: ImageProps) => {
 	}
 
 	return hasWrapper ? (
-		<div {...wrapperAttributes}>
+		<Wrapper {...wrapperAttributes}>
 			<img {...imageAttributes} alt={altText} />
-		</div>
+		</Wrapper>
 	) : (
 		<img {...imageAttributes} alt={altText} />
 	);
